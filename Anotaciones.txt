@@ -19,6 +19,8 @@ Para compilar:
 •	:l archivo.hs para cargar el archivo a compilar.
 •	Comentarios : -- para una sola línea, {- -} para varias líneas.
 
+Generalidades de la sintaxis de Haskell:
 
+•   Para obtener el cociente, debo utilizar {/}, para hacer la division entera, debo usar {`div`}.
 
 
